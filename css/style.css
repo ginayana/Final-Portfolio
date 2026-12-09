@@ -1,0 +1,720 @@
+/********************************
+Bootstrap Variables Override
+**********************************/
+:root {
+    --primary-light: #A6B0CF;
+
+    --primary-dark: #274690;
+
+    --primary-color: #576CA8;
+    
+    --secondary-light: #F3F4F5;
+
+    --secondary-color: #1433a7;
+
+    --secondary-dark: #1B264F;
+
+    /* Replace the main body font from your UI Kit */
+    --bs-font-sans-serif: 'Fredoka', verdana, sans-serif;
+    --bs-body-font: 'Nunito', verdana, sans-serif;
+
+    /* Optional: Replace gradient from your UI Kit */
+    --bs-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
+
+    --off-white: #f3f4f5
+}
+
+/********************************
+Global Styles and UI Components
+**********************************/
+.great-vibes-regular {
+        font-family: "Great Vibes", cursive;
+        font-weight: 400;
+        font-style: normal;
+    }
+
+    
+    .inter-text {
+        font-family: "Inter", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: normal;
+    }
+
+body {
+    background-color: #F3F4F5;
+}
+
+section,
+.container,
+.container-fluid {
+    background-color: transparent;
+}
+
+.bg-white,
+.card,
+.modal-content,
+.navbar {
+    background-color: var(--off-white) !important;
+}
+
+header {
+    position: relative;
+    z-index: 1000;
+}
+
+.navbar {
+
+    /* Optional: Stretch the navbar across the full width */
+    width: 100%;
+
+    /* Optional: Add inner spacing to the navbar */
+    padding: 10px 20px;
+}
+
+.navbar-nav .nav-link {
+    padding: 8px 15px;
+}
+
+.navbar-collapse {
+    text-align: right;
+}
+
+.navbar-nav{
+    margin-left: auto;
+    align-items: flex-end;
+}
+
+.banner-image {
+    width: 100%;
+    height: auto; /* Set your desired banner height */
+    object-fit: cover; /* Crops the image to fit without distorting it */
+    display: block;
+}
+
+.hero-banner {
+    position: relative;
+}
+
+.card-img-overlay {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 0px;
+}
+
+.hero-heading {
+    font-family: "Great Vibes", cursive;
+    font-size: clamp(60px, 18vw, 225px);
+    color: var(--secondary-dark);
+    line-height: 0.8;
+    margin: 0;
+}
+
+.hero-subheading {
+    font-family: "Inter", sans-serif;
+    font-size: clamp(30px, 8vw, 80px);
+    font-weight: 700;
+    color: var(--secondary-dark);
+    line-height: 0.8;
+    margin: 0;
+}
+
+.container-fluid{
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.projects-header {
+    font-family: "Inter", sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--secondary-light);
+    padding: 10px;
+    background-color: var(--primary-dark);
+
+}
+
+.projects .card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.projects .card-body .btn {
+    margin-top: auto;
+}
+
+.project-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.about-me-header {
+    font-family: "Inter", sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--secondary-light);
+    padding: 10px;
+    background-color: var(--primary-dark);
+    margin: 0;
+}
+
+.about-content {
+    padding: 15px;
+    margin: 5px;
+}
+
+.footer-header {
+    color: var(--secondary-light);
+    /* Optional: Center footer elements */
+    text-align: start;
+}
+
+/*Transparent modal background */
+.modal-backdrop.show {
+    opacity: 0.55;
+    backdrop-filter: blur(8px);
+}
+
+/*Popup window*/
+
+#tmeModal .modal-content {
+    background-color: #F3F4F5;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+#websiteModal .modal-content {
+    background-color: #F3F4F5;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+#posterModal .modal-content {
+    background-color: #F3F4F5;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/*Popup size*/
+#tmeModal .modal-dialog {
+    max-width: 90%;
+    height: 90vh;
+}
+
+#websiteModal .modal-dialog {
+    max-width: 90%;
+    height: 90vh;
+}
+
+#posterModal .modal-dialog {
+    max-width: 90%;
+    height: 90vh;
+}
+
+.case-study-frame {
+    width: 100%;
+    height: 90vh;
+    border: none;
+    display: block;
+}
+
+/*Close button*/
+#tmeModal .modal-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 10;
+}
+
+#websiteModal .modal-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 10;
+}
+
+#posterModal .modal-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 10;
+}
+
+.case-study-intro {
+    padding: 5em 0;
+    background-color: var(--secondary-light);
+}
+
+.case-study-header {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 60px;
+}
+
+.case-study-title {
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    color: var(--secondary-dark);
+    margin-bottom: 25px;
+}
+
+.case-study-caption {
+    font-size: 1.3rem;
+    margin: 0 auto;
+}
+
+.case-study-section {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    margin-top: 0 !important;
+}
+
+.case-study-page .project-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    border-top: 1px solid var(--primary-light);
+    padding-top: 30px;
+    text-align: center;
+    width: 100%;
+    min-width: 0;
+}
+
+.case-study-page .case-study-gallery {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 50px;
+    align-items: center;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.case-study-page .gallery-column {
+    min-width: 0;
+}
+
+.case-study-page .gallery-description {
+    min-width: 0;
+    padding: 20px;
+}
+
+.case-study-page .gallery-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    background-color: rgba(27, 38, 79, 0.85);
+    color: white;
+    border: none;
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 1;
+    visibility: visible;
+}
+
+.case-study-page .gallery-arrow:hover {
+    background-color: #274690;
+}
+
+.case-study-page .gallery-arrow.prev {
+    left: 15px;
+}
+
+.case-study-page .gallery-arrow.next {
+    right: 15px;
+}
+
+.case-study-page .image-carousel {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: #F3F4F5;
+}
+
+.case-study-page .image-carousel img {
+     width: 100%;
+     height: 100%;
+     object-fit: contain;
+     display: block;
+}
+
+/* Flipped gallery for case study page */
+
+.case-study-page .flipped-gallery {
+    grid-template-columns: 0.8fr 1.2fr;
+}
+
+.btn-primary {
+    /* Optional: Change primary button background color to primary color */
+    background-color: var(--secondary-dark);
+    /* Optional: Remove primary button outline */
+    border: 1px solid var(--secondary-color);
+    color: var(--secondary-light);
+}
+
+.btn-primary:hover {
+    /* Optional: Change primary button hover state background and text color  */
+    background-color: var(--secondary-light);
+    color: var(--secondary-color);
+}
+
+
+.btn-link {
+    /* Optional: Change link button text color to secondary color */
+    color: var(--primary-light);
+}
+
+.btn-link:hover {
+    /* Optional: Change link button hover state text color to primary color */
+    color: var(--secondary-light);
+}
+
+/********************************
+Typography
+**********************************/
+h1 {
+    font-family: "Great Vibes";
+    font-size: 155px;
+    padding-bottom: 0%;
+    padding-top: 10%;
+}
+
+h2 {
+    font-family: "Inter", sans-serif;
+    font-size: 72px;
+    font-weight: 700;
+    color: #1433a7;
+}
+
+h3 {
+    font-family: "Inter", sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+
+h4 {
+    font-family: "Great Vibes", cursive;
+    font-size: 50px;
+    font-weight: 700;
+    padding-top: 10px;
+}
+h5 {
+    font-family: "Source Serif 4";
+    font-size: x-small;
+    font-weight: 300;
+    padding-top: 0%;
+}
+h6 {
+    font-family: "Source Serif 4";
+    font-size: 13px;
+    font-weight: 425;
+    padding-top: 5px;
+}
+
+h2 {
+    /* Optional: Adjust font-size of heading 2 */
+    font-size: 2rem;
+}
+
+p {
+    font-family: "Inter";
+    font-size: medium;
+    font-weight: 350;
+}
+
+.display-1 {
+    /* Optional: Customizes display-1 style based on my Figma UI kit */
+    font-weight: 800;
+    font-size: 4.5rem;
+    line-height: 100%;
+    letter-spacing: -0.2rem;
+}
+
+.display-2 {
+    /* Optional: Customizes display-2 style based on my Figma UI kit */
+    font-weight: 700;
+    font-size: 2.75rem;
+    line-height: 100%;
+    letter-spacing: -0.2rem;
+}
+
+.kicker {
+    /* Optional: Establish new custom text style class called "kicker" */
+    text-transform: uppercase;
+    font-weight: 400;
+    font-size: 1.25rem;
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+    /* Optional: Customize responsive style for display-1 on small devices and larger */
+    .display-1 {
+        font-size: 4rem;
+    }
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+.hero {
+    /* width: 1320px; */
+    margin: 0 auto;
+}
+
+section {
+    padding: 0;
+}
+
+footer {
+    background-color: var(--secondary-color);
+}
+
+svg {
+    color: #333;
+    width: 25px;
+    height: 25px;
+    padding: .2em;
+}
+
+.text-centered {
+    text-align: center;
+}
+.text-left {
+    text-align: left;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.text-middle {
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* GRID */
+.row {
+    --gridgap: 2em;
+}
+.row2 {
+    --gridgap2: 0em;
+}
+.row>* {
+    margin-top: var(--gridgap);
+    margin-bottom: var(--gridgap);
+}
+.row2 + .row2 {
+    margin-top: var(--gridgap2);
+    margin-bottom: var(--gridgap2);
+}
+
+@media screen and (max-width: 767px) {
+    .case-study-page .project-details {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .case-study-page .case-study-gallery {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .case-study-page .gallery-description {
+        padding: 10px
+    }
+
+    .case-study-page .flipped-gallery {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .case-study-page .flipped-gallery .gallery-column {
+        grid-row: 1;
+    }
+
+    .case-study-page .flipped-gallery .gallery-description {
+        grid-row: 2;
+    }
+}
+
+@media (min-width: 768px) {
+    .row {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: var(--gridgap);
+        /* place-items: center; */
+    }
+
+    /* COMMONLY USED SEMANTIC COLUMN WIDTHS */
+    .one-half {
+        grid-column: auto / span 6;
+    }
+
+    .one-third {
+        grid-column: auto / span 4;
+    }
+
+    .two-thirds {
+        grid-column: auto / span 8;
+    }
+
+    .one-fourth {
+        grid-column: auto / span 3;
+    }
+
+    .three-fourths {
+        grid-column: auto / span 9;
+    }
+
+    /* 12 COLUMN CLASSES */
+    .col-1 {
+        grid-column: auto / span 1;
+    }
+
+    .col-2 {
+        grid-column: auto / span 2;
+    }
+
+    .col-3 {
+        grid-column: auto / span 3;
+    }
+
+    .col-4 {
+        grid-column: auto / span 4;
+    }
+
+    .col-5 {
+        grid-column: auto / span 5;
+    }
+
+    .col-6 {
+        grid-column: auto / span 6;
+    }
+
+    .col-7 {
+        grid-column: auto / span 7;
+    }
+
+    .col-8 {
+        grid-column: auto / span 8;
+    }
+
+    .col-9 {
+        grid-column: auto / span 9;
+    }
+
+    .col-10 {
+        grid-column: auto / span 10;
+    }
+
+    .col-11 {
+        grid-column: auto / span 11;
+    }
+
+    .col-12 {
+        grid-column: auto / span 12;
+    }
+
+    /* COMMONLY CENTERED COLUMNS */
+    .one-half.centered {
+        grid-column: 4 / span 6;
+    }
+
+    .one-third.centered {
+        grid-column: 5 / span 4;
+    }
+
+    .two-thirds.centered {
+        grid-column: 3 / span 8;
+    }
+
+    /* PUSHES */
+    .push-1 {
+        grid-column-start: 2;
+    }
+
+    .push-2 {
+        grid-column-start: 3;
+    }
+
+    .push-3 {
+        grid-column-start: 4;
+    }
+
+    .push-4 {
+        grid-column-start: 5;
+    }
+
+    .push-5 {
+        grid-column-start: 6;
+    }
+
+    .push-6 {
+        grid-column-start: 7;
+    }
+
+    .push-7 {
+        grid-column-start: 8;
+    }
+
+    .push-8 {
+        grid-column-start: 9;
+    }
+
+    .push-9 {
+        grid-column-start: 10;
+    }
+
+    .push-10 {
+        grid-column-start: 11;
+    }
+
+    .push-11 {
+        grid-column-start: 12;
+    }
+
+    /* SWAP (REVERSE) COLUMNS - WORKS ONLY w/ 2 CHILDREN  */
+    .row.swapped > *:first-child { order: 2; }
+    .row.swapped > *:last-child { order: 1; }
+
+    .social-links {
+    display: flex;
+    justify-content: end;
+    padding: 5em 0 0 0;
+    }
+
+    .case-study-intro,
+    .case-study-section {
+        padding: 3em 0;
+    }
+
+    .project-details {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .case-study-header {
+        margin-bottom: 40px;
+    }
+}
